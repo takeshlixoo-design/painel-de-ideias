@@ -41,4 +41,4 @@ Os números exibidos no final da página são calculados a partir da própria li
 
 As ideias ficam apenas no estado do React. Por isso, ao atualizar a página, a lista começa vazia novamente.
 
-obs: eu já tinha feito esse projeto a alguns messes atrás, mas eu tinha deixado como privado, corrigi esse e dei mais alguns ajustes no projeto
+obs: eu já tinha feito esse projeto a alguns messes atrás, mas eu tinha deixado como privado, corrigi esse erro e dei mais alguns ajustes no projeto
