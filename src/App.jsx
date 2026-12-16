@@ -58,22 +58,20 @@ function App() {
       <section className="app-card">
         <header className="topbar">
           <div className="brand">
-            <div className="brand-icon" aria-hidden="true">✳</div>
             <span>Painel de ideias</span>
           </div>
-          <span className="status-pill">Organização pessoal</span>
+          <span className="status-pill">Anotações e tarefas</span>
         </header>
 
         <section className="hero">
-          <p className="eyebrow">ANOTAÇÕES</p>
-          <h1>Suas ideias</h1>
+          <h1>Minhas ideias</h1>
           <p className="hero-description">
-            Anote o que você quer fazer e acompanhe o que já foi concluído.
+            Um espaço para guardar ideias e acompanhar o que falta fazer.
           </p>
         </section>
 
         <section className="composer" aria-labelledby="form-title">
-          <h2 id="form-title">Adicionar ideia</h2>
+          <h2 id="form-title">Nova ideia</h2>
           <form onSubmit={handleSubmit} className="idea-form">
             <label className="sr-only" htmlFor="new-idea">Descreva sua ideia</label>
             <input
@@ -100,8 +98,7 @@ function App() {
         <section className="ideas-section" aria-labelledby="ideas-title">
           <div className="section-heading">
             <div>
-              <p className="eyebrow">LISTA</p>
-              <h2 id="ideas-title">Minhas ideias <span className="total-badge">{ideas.length}</span></h2>
+              <h2 id="ideas-title">Lista <span className="total-badge">{ideas.length}</span></h2>
             </div>
             <div className="filters" aria-label="Filtrar ideias">
               <button type="button" className={filter === "all" ? "filter active" : "filter"} onClick={() => setFilter("all")}>Todas</button>
@@ -113,11 +110,11 @@ function App() {
           {visibleIdeas.length === 0 ? (
             <div className="empty-state">
               <div className="empty-icon" aria-hidden="true">{ideas.length === 0 ? "✧" : "⌕"}</div>
-              <h3>{ideas.length === 0 ? "Seu próximo projeto começa aqui" : "Nada por aqui ainda"}</h3>
+              <h3>{ideas.length === 0 ? "Nenhuma ideia por enquanto" : "Nenhum resultado"}</h3>
               <p>
                 {ideas.length === 0
-                  ? "Escreva sua primeira ideia no campo acima e ela vai aparecer aqui."
-                  : "Não há ideias nesta categoria. Experimente outro filtro."}
+                  ? "Adicione uma ideia usando o campo acima."
+                  : "Não há itens nesse filtro."}
               </p>
             </div>
           ) : (
@@ -152,18 +149,15 @@ function App() {
 
         <footer className="summary">
           <div className="summary-item">
-            <span className="summary-icon">✳</span>
-            <span><strong>{`${ideas.length} ${ideas.length === 1 ? "ideia" : "ideias"}`}</strong><small>no painel</small></span>
+            <span><strong>{`${ideas.length} ${ideas.length === 1 ? "ideia" : "ideias"}`}</strong><small>no total</small></span>
           </div>
           <div className="summary-divider"></div>
           <div className="summary-item">
-            <span className="summary-icon completed-icon">✓</span>
-            <span><strong>{`${completedCount} ${completedCount === 1 ? "concluída" : "concluídas"}`}</strong><small>finalizadas</small></span>
+            <span><strong>{`${completedCount} ${completedCount === 1 ? "concluída" : "concluídas"}`}</strong><small>concluídas</small></span>
           </div>
           <div className="summary-divider"></div>
           <div className="summary-item">
-            <span className="summary-icon pending-icon">◷</span>
-            <span><strong>{pendingCount}</strong><small>em andamento</small></span>
+            <span><strong>{pendingCount}</strong><small>pendentes</small></span>
           </div>
         </footer>
         
