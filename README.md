@@ -40,3 +40,5 @@ A função `toggleIdea` usa `map()` para atualizar o item marcado. A função `r
 Os números exibidos no final da página são calculados a partir da própria lista. O filtro também é aplicado sobre `ideas`, sem criar uma segunda lista.
 
 As ideias ficam apenas no estado do React. Por isso, ao atualizar a página, a lista começa vazia novamente.
+
+obs: eu já tinha feito esse projeto a alguns messes atrás, mas eu tinha deixado como privado, corrigi esse e dei mais alguns ajustes no projeto
